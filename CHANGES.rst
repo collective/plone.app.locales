@@ -1,3 +1,19 @@
+7.0.6 (2026-12-12)
+------------------
+
+New features:
+
+
+- Update eu, fr and nl translations. @erral @bsuttor @robertherzog @ingovdb
+
+
+Internal:
+
+
+- Update configuration files.
+  [plone devs]
+
+
 7.0.5 (2026-11-06)
 ------------------
 
